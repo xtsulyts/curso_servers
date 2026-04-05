@@ -140,7 +140,7 @@
 
 | Clase | Tema | Estado |
 |-------|------|--------|
-| 01 | Terminal y SSH | En curso |
+| 01 | Terminal y SSH | ✓ Completa |
 | 02 | tmux | En curso |
 | 03 | Permisos y usuarios | Pendiente |
 | 04 | Paquetes y Python | Pendiente |
