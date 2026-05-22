@@ -151,3 +151,5 @@ nano ~/.bashrc             # editar aliases y variables de entorno
 source ~/.bashrc           # aplicar cambios del .bashrc sin reiniciar
 tail /var/log/auth.log     # ver últimas conexiones SSH
 ```
+# Estado de carga de bateria
+ssh usuario@192.168.0.9 "cat /sys/class/power_supply/BAT0/capacit
